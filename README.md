@@ -1,8 +1,10 @@
-# midnight-agent-skills
+<h1 align="center">midnight-agent-skills</h1>
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.23502955.svg)](https://doi.org/10.5281/zenodo.23502955)
+<p align="center">
+  <a href="https://doi.org/10.5281/zenodo.23502955"><img src="https://zenodo.org/badge/DOI/10.5281/zenodo.23502955.svg" alt="DOI"></a>
+</p>
 
-Five core skills, plus four reviewed workflow skills, for closed-loop AI agents (Claude Code, Codex, Grok, Hermes). The rule they enforce: **the model does not own accept, post, pay, or remember.**
+<p align="center"><b>Five core skills, plus four reviewed workflow skills, for closed-loop AI agents (Claude Code, Codex, Grok, Hermes). The rule they enforce: the model does not own accept, post, pay, or remember.</b></p>
 
 | Skill | What it does |
 |---|---|
@@ -125,3 +127,7 @@ Apache License 2.0. See [LICENSE](LICENSE). Copyright 2026 Alex Bouchard.
 - [agentic-graph-orchestration](https://github.com/abouchard11/agentic-graph-orchestration) — work topology (canonical)
 - [midnight-reasoning](https://github.com/abouchard11/midnight-reasoning) — cross-run reflection / critic
 - Kiel — operator UI, live at runkiel.com (source private)
+
+---
+
+Built by [Alex Bouchard](https://github.com/abouchard11) at [MidnightDev](https://midnightdev.dev) · [Work with me](https://midnightdev.dev/services)
